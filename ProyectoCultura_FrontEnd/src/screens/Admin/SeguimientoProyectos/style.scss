@@ -1,0 +1,51 @@
+.header__seguimiento {
+    width: 100%;
+    height: 83px;
+    background-color: #ffffff;
+
+    .title__header {
+        padding-left: 49px;
+        padding-top: 16px;
+        padding-bottom: 40px;
+    }
+}
+
+.menu {
+    max-height: 400px;
+    overflow: auto;
+    overflow-x: hidden;
+    border: 2px solid #f0f0f0;
+    .container__criterios__item {
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+        width: 100%;
+        background-color: white;
+        .criterio {
+            background-color: white;
+            .criterio-content {
+                border:  0.800000011920929px solid #CBD6E2;
+                background-color: #F5FAFC;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 13px 14px;
+                width: 937px;
+                height: 41px;
+                margin-bottom: 8px;
+                border-radius: 10px;
+                color: #8796A5;
+                font-size: 12px;
+            }
+        }
+
+        .ant-checkbox-wrapper + .ant-checkbox-wrapper {
+            margin: 0;
+        }
+    }
+}
+
+.titulo-proyectos {
+    padding-top: 20px;
+    padding-left: 20px;
+}

@@ -1,0 +1,8 @@
+@use "sass:map";
+
+$screensize: (
+  "phone": 360px,
+  "tablet": 768px,
+  "desktop": 1366px,
+  "bigdesktop": 1920px,
+);

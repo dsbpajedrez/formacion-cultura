@@ -1,0 +1,352 @@
+
+@media (max-width: 781px) {
+  .nav_mobile {
+    display: flex !important;
+  }
+}
+
+.drawerAdjust{
+  z-index: 0!important;
+
+  .ant-drawer-body{
+    background-color: #E6EFFD;
+    margin-top: 72px;
+  }
+  .ant-drawer-footer{
+    padding: 10px 16px 72px;
+    background: #3467cc;
+  }
+}
+
+
+.nav_mobile {
+  background-color: #3467cc;
+  display:none;
+  padding:8px 30px;
+  position:sticky!important;
+  top:0;
+  z-index:9999;
+
+ }
+ .nav_mobile .logo_flex {
+  flex:1;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  width:100%;
+  max-width:70%
+ }
+ .logo_flex .colormobil {
+  width:100%!important;
+  min-width:230px!important;
+  text-align:center;
+  display:flex;
+  align-items:center;
+  justify-content:center
+ }
+ .logo_alcaldia_22 .colormobil img {
+  width:140px
+ }
+ .colormobil .escudo_armas {
+  text-align:center!important
+ }
+ .logo_flex .colormobil .escudo_armas img {
+  width:30px
+ }
+ .logo_flex .colormobil .cont_logo .adm {
+  font-size:18.7px!important;
+  font-weight:600!important;
+  line-height:15px!important;
+  color:#fff!important
+ }
+ .logo_flex .colormobil .cont_logo .ctei {
+  font-size:12px!important;
+  color:#fff!important;
+  text-align:left!important;
+  font-weight:500!important;
+  padding-top:3px!important
+ }
+ .logo_flex .colormobil .cont_logo .distrito {
+  color:#fff!important;
+  margin-bottom:0!important;
+  margin-top:-7px!important;
+  background-color:var(--azul);
+  position:relative!important;
+  font-size:11px!important;
+  margin-left:50px!important
+ }
+ .logo_flex .colormobil .linea_logo_desk {
+  margin-top:2px!important;
+  background-color:#fff;
+  width:100%;
+  max-width:87%;
+  height:3px
+ }
+ .ventana_tamobil {
+  position:absolute;
+  z-index:99999;
+  background-color:var(--azul);
+  color:#fff;
+  border:0;
+  margin-left:0;
+  width:100%;
+  max-width:100%;
+  min-height:60px;
+  display:flex;
+  align-items:center;
+  justify-content:center
+ }
+ .ventana_tamobil a {
+  color:#fff
+ }
+ .ventana_tamobil .cuerpotraductor_mob {
+  background-color:var(--azul);
+  border-radius:0;
+  width:100%;
+  max-width:100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:7px;
+  padding-left:20px;
+  margin-left:-20px;
+  margin-top:-12px
+ }
+ .cuerpotraductor_mob .idiomas {
+  width:100%;
+  max-width:80%
+ }
+ .cuerpotraductor_mob .idiomas p {
+  font-size:14px;
+  line-height:13px;
+  margin-bottom:0;
+  padding-bottom:6px
+ }
+ .listado_banderas {
+  width:80%;
+  background-color:#fff;
+  border-radius:50px;
+  padding:5px 10px;
+  padding-bottom:2px;
+  color:var(--azul);
+  display:flex
+ }
+ .listado_banderas .iconomundo {
+  font-size:21px
+ }
+ .cuerpotraductor_mob .idiomas #flags {
+  width:100%;
+  max-width:100%
+ }
+ .cuerpotraductor_mob .cerrar {
+  width:100%;
+  max-width:20%;
+  text-align:center;
+  font-size:30px;
+  display:flex;
+  align-items:center;
+  justify-content:center
+ }
+ .nav_mobile .grid_menumobile_ {
+  width:100%;
+  max-width:15%;
+  text-align:left;
+  cursor:pointer;
+  color:#fff;
+  flex:1;
+  display:flex;
+  justify-content:flex-start;
+  align-items:right;
+  // text-align:right;
+  // align-items:center
+ }
+ .nav_mobile .grid_menumobile_ ion-icon {
+  font-size:38px
+ }
+ .nav_mobile .bus_nav_top {
+  width:100%;
+  max-width:15%;
+  color:#fff;
+  font-size:26px;
+  cursor:pointer;
+  flex:1;
+  display:flex;
+  justify-content:flex-end;
+  align-items:center
+ }
+ .nav_mobile .bus_nav_top2 {
+  width:100%;
+  max-width:15%;
+  color:#fff;
+  font-size:26px;
+  cursor:pointer;
+  flex:1;
+  display:flex;
+  justify-content:flex-start;
+  align-items:center
+ }
+ .secretarias_mobiles {
+  background-color:#e6effd;
+  z-index:999;
+  position:sticky;
+  top:60px
+ }
+ .secretarias_mobiles .desplegar_secres {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:var(--azul);
+  font-size:13px;
+  padding:10px 10px;
+  // display:block;
+  width:100%;
+  text-align:center
+ }
+ .secretarias_mobiles .desplegar_secres .icono_desplegar {
+  margin-bottom:-3px;
+  margin-left:5px
+ }
+ .top_nav .botonabrirmenu {
+  background-color:var(--azul);
+  border:0;
+  color:#fff
+ }
+ .img_logo_mobile{
+  width: 100%;
+  max-height: 60px;
+ }
+
+
+ .modal-dialog {
+  position: relative;
+  width: auto;
+  margin: 0.5rem;
+  pointer-events: none;
+}
+
+.modalmobile_ {
+  z-index: 99900
+}
+
+.modalmobile_ .modal-dialog {
+  margin: 0;
+  border-radius: 0;
+}
+
+.modalmobile_ .modal-body {
+  padding: 0;
+  border-radius: 0
+}
+
+.modalmobile_ .modal-content {
+  border-radius: 0;
+  border: 0
+}
+
+.menu_sidebar {
+  min-height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 9999999;
+  top: 0;
+  left: 0;
+  overflow-x: hidden;
+  transition: .5s
+}
+
+.login_mobile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #e6f0fd;
+  padding-top: 20px;
+  padding-bottom: 20px
+}
+
+.login_mobile .login,
+.login_mobile .registro {
+  width: 100%;
+  max-width: 50%;
+  text-align: center
+}
+
+.login_mobile .login ion-icon,
+.login_mobile .registro ion-icon {
+  font-size: 30px
+}
+
+.login_mobile .login p,
+.login_mobile .registro p {
+  font-size: 13px
+}
+
+.login_mobile .registro a {
+  color: #000
+}
+
+
+
+
+.menu_categorias_ ul {
+  margin-bottom: 0;
+  padding-left: 0
+}
+
+.menu_categorias_ li {
+  background-color: #e6f0fd;
+  border-bottom: 1px solid #dadada
+}
+
+.menu_categorias_ li a {
+  color: #000;
+  padding: 12px 30px;
+  font-size: 15px;
+  display: block
+}
+
+.menu_categorias_ li a:hover {
+  background-color: #fb8406;
+  text-decoration: none;
+  color: #fff
+}
+
+
+.mobile_menu .zocalo_menu {
+  width: 100%;
+  max-width: 90%;
+  margin: auto;
+  margin-top: 30px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center
+}
+
+.zocalo_menu .z_alcalmed {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 60%;
+  text-align: left
+}
+
+.z_alcalmed .namealcaldia {
+  color: #fff;
+  font-size: 13px;
+  margin-top: 4px
+}
+
+.zocalo_menu .z_govier {
+  width: 100%;
+  max-width: 40%;
+  text-align: right
+}
+
+.zocalo_menu .z_govier img {
+  width: 100px;
+  height: auto
+}
+
+.titulo_ente_ a {
+  font-size: 16px!important;
+}

@@ -1,0 +1,28 @@
+.container-title-left-morado-information-component {
+  border-bottom: 3px solid #03212D;
+  margin-bottom: -2px;
+}
+
+.container-title-left-azul-information-component {
+  border-bottom: 3px solid #3b73a0;
+  margin-bottom: -2px;
+}
+
+.tabla-information-anexos {
+  thead > tr > th {
+    font-family: "Work-Sans-SemiBold";
+    background-color: #f2f2f2;
+  }
+  tbody > tr:nth-child(4n + 2) td {
+    font-family: "Work-Sans-Regular";
+    background-color: #f2f2f2;
+  }
+  .ant-table-tbody > tr > td {
+    height: 50px!important;
+    padding: 0 0 0 0!important;
+  }
+  .ant-table-tbody > tr > td:nth-child(1),
+  .ant-table-tbody > tr > td:nth-child(2) {
+    padding: 0 0 0 21px!important;
+  }
+}

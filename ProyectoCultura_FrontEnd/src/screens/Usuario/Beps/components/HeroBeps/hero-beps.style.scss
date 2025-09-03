@@ -1,0 +1,31 @@
+.hero {
+    background-color: rgb(175, 62, 151);
+    background-image: url("../../../../../assets/landing/ImageContainerBuscarConvocatorias.jpg");
+    background-blend-mode: soft-light;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    width: 100%;
+    align-items: center;
+    padding: 40px 70px;
+    // opacity: .3;
+
+    .img__hero {
+        width: 150px;
+    }
+
+    .hero__content {
+        margin-left: 20px;
+        width: 50%;
+        .no__space {
+            color: #ffff;
+            font-weight: bold;
+            margin: 0;
+            padding: 0;
+        }
+        .hero__text {
+            color: #fff;
+        }
+    }
+}

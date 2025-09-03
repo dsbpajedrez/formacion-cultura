@@ -1,0 +1,261 @@
+.container__header {
+  background-color: #3467cc;
+  display: flex;
+  width: 100%;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  @media (max-width: 781px) {
+    display: none;
+  }
+
+  .landing-iniciar-sesion {
+    padding-right: 16px;
+    border-right: 1px solid white;
+  }
+
+  .landing-iniciar-sesion:hover {
+    cursor: pointer;
+  }
+
+  .landing-registrarse {
+    padding-left: 16px;
+  }
+
+  .landing-registrarse:hover {
+    cursor: pointer;
+  }
+
+  .logo__header {
+    .logo__img {
+      width: 10%;
+
+      @media (min-width: 1023px) {
+        width: 13%;
+      }
+
+      @media (min-width: 1279px) {
+        width: 10%;
+      }
+
+      @media (min-width: 1439px) {
+        width: 13%;
+      }
+
+      @media (min-width: 1919px) {
+        width: 13%;
+      }
+    }
+  }
+
+}
+
+.sticky {
+  position: sticky !important;
+  top: 0px !important;
+  z-index: 999 !important;
+}
+
+.container__shield__section {
+
+  background-color: #e6effd;
+  display: flex;
+  padding-top: 0.5%;
+  padding-bottom: 0.5%;
+  line-height: normal;
+  @media (max-width: 781px) {
+    display: none;
+  }
+
+  .shield___image__content {
+    width: 3%;
+    margin-left: 16px;
+
+    .logo__escudo {
+      width: 70%;
+    }
+  }
+
+  .container-fluid2 {
+    .header_alcaldia .menu_alcaldia_ {
+      width: 100% !important;
+      max-width: 80% !important;
+      float: right;
+      overflow: hidden !important;
+      padding-top: 15px;
+      text-align: right;
+    }
+
+    .header_alcaldia .menu_alcaldia_ li {
+      list-style: none !important;
+      padding: 0 7px !important;
+      font-size: 14px !important;
+      display: inline !important;
+      justify-content: flex-end !important;
+    }
+
+    .header_alcaldia .menu_alcaldia_ li a {
+      color: #000 !important;
+    }
+
+    .header_alcaldia .menu_alcaldia_ li .orange_ {
+      color: #ff8403 !important;
+      font-weight: 600 !important;
+    }
+
+    .header_alcaldia .menu_alcaldia_ li a:hover {
+      color: #ff8403 !important;
+      text-decoration: none !important;
+    }
+
+    .header_alcaldia .menu_alcaldia_ ion-icon {
+      color: #36c !important;
+      background-color: #fff !important;
+      padding: 4px !important;
+      border-radius: 30px !important;
+      float: right;
+      font-size: 19px !important;
+    }
+  }
+
+  .shield__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+
+.span-icon-header span {
+  display: none;
+}
+
+.span-icon-header:hover span {
+  display: flex;
+}
+
+.header_alcaldia {
+  background-color: var(--azul-claro);
+  display: flex;
+  width: 100%;
+  position: sticky;
+  top: 55px;
+  z-index: 9999;
+}
+
+.header_alcaldia.fixed {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  z-index: 100;
+  transition: .5s
+}
+
+.header_alcaldia .header_content {
+  display: flex
+}
+
+.header_alcaldia .menu_alcaldia_ {
+  width: 100%;
+  max-width: 80%;
+  float: right;
+  overflow: hidden;
+  padding-top: 15px;
+  text-align: right
+}
+
+.header_alcaldia .menu_alcaldia_ li {
+  list-style: none;
+  padding: 0 7px;
+  font-size: 14px;
+  display: inline;
+  justify-content: flex-end
+}
+
+.header_alcaldia .menu_alcaldia_ li a {
+  color: #000
+}
+
+.header_alcaldia .menu_alcaldia_ li .orange_ {
+  color: #ff8403;
+  font-weight: 600
+}
+
+.header_alcaldia .menu_alcaldia_ li a:hover {
+  color: #ff8403;
+  text-decoration: none
+}
+
+.header_alcaldia .menu_alcaldia_ .busca_menu_icon {
+  color: #36c;
+}
+
+.top_nav {
+  background-color: var(--azul);
+  color: #fff;
+  padding-top: 10px;
+  padding-bottom: 5px;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 99999
+}
+
+.top_nav .logo_gov {
+  float: left
+}
+
+.top_nav .logo_gov img {
+  width: 116px;
+  height: auto;
+  display: block;
+  margin-top: 5px;
+  margin-left: -10px
+}
+
+.top_nav .buscador_nav {
+  float: right
+}
+
+.top_nav .buscador_nav input[type=text] {
+  border: 1.9px solid #fff;
+  color: #fff;
+  border-radius: 30px;
+  font-size: 13px;
+  padding: 4px 10px;
+  background-color: var(--azul);
+  width: 100%;
+  max-width: 172px;
+  margin-top: 2px
+}
+
+.top_nav .buscador_nav input[type=text]:focus {
+  outline: 0
+}
+
+.top_nav .buscador_nav input[type=text]::-webkit-input-placeholder {
+  color: #fff
+}
+
+.contenido_buscador_modal {
+  padding: 30px
+}
+
+.top_nav .alcaldia_menu_top {
+  float: right;
+  padding-left: 50px;
+  width: 100%;
+  max-width: 22%
+}
+
+.top_nav .alcaldia_menu_top .titulalcaldia_ {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 12px;
+  align-items: center;
+  margin-top: 3px;
+  font-family: var(--fuente-work);
+  cursor: pointer
+}
+
+.menu2 a {
+  text-decoration: none !important;
+}

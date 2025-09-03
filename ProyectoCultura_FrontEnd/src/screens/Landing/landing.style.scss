@@ -1,0 +1,508 @@
+.container-title-right-landing {
+  display: flex;
+  align-items: center;
+}
+
+.container-title-right-landing:hover {
+  cursor: pointer;
+  color: #ff8900 !important;
+}
+
+.container-titles-landing-prinicipal {
+  margin-bottom: 20px;
+  padding-right: 0px !important;
+  border-bottom: 1px solid #707070;
+}
+
+.card-template-convocatoria-info:hover {
+  box-shadow: 0px 10px 30px #0000001A !important;
+}
+
+.card-detail-convocatoria {
+  height: auto !important;
+  margin: auto !important;
+  margin-top: -300px !important;
+  width: 90% !important;
+}
+
+.spinner-container-styles {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.cabecera-detalle-convocatoria {
+  font-size: 28px !important;
+}
+
+.information-convocatoria-template {
+  .card-detail-convocatoria {
+    border-radius: 0 !important;
+  }
+
+  .ant-card-bordered {
+    border: none !important;
+  }
+}
+
+.cabecera-detalle-nombre-convocatoria {
+  font-family: 'Montserrat-Bold' !important;
+}
+
+.cabecera-detalle-nombre-categoria {
+  font-family: 'Montserrat-Regular' !important;
+}
+
+.container-date-responsive-card,
+.cabecera-detalle-tiempo-faltante-responsive {
+  display: none;
+}
+
+.cabecera-detalle-tiempo-faltante-no-responsive {
+  @media (min-width: 781px) {
+    position: absolute !important;
+    top: 0 !important;
+    right: 4rem !important;
+    background-color: white !important;
+    margin-top: -150px !important;
+  }
+
+  @media (max-width: 781px) {
+    position: static !important;
+    margin: 30px auto !important;
+  }
+}
+
+.card-detalle-convocatoria {
+  width: 100% !important;
+  height: 156px !important;
+  margin: auto !important;
+  border: 1px solid #D6D6D6;
+  border-radius: 10px;
+  margin-top: 40px !important;
+  background: #F8F8F8 0% 0% no-repeat padding-box !important;
+}
+
+.background-buttons-footer {
+  background: #FFFFFF 0% 0% no-repeat padding-box;
+  box-shadow: 0px -5px 30px #00000029;
+  opacity: 0.95;
+}
+
+.button-blanco-radius-detalle {
+  background-color: #fff !important;
+  color: #1faeef !important;
+  border: 1px solid #1faeef !important;
+  border-radius: 25px !important;
+  margin-top: 20px !important;
+  margin-bottom: 20px !important;
+  width: 187px !important;
+  height: 36px !important;
+  margin-left: 40px !important;
+  margin-right: 40px !important;
+
+  @media (min-width: 1023px) {
+    font-size: 10px !important;
+  }
+
+  @media (min-width: 1279px) {
+    font-size: 12px !important;
+  }
+
+  @media (min-width: 1439px) {
+    font-size: 12px !important;
+  }
+
+  @media (min-width: 1919px) {
+    font-size: 14px !important;
+  }
+}
+
+._x {
+  display: inline-block;
+  margin-bottom: -1.5px;
+}
+
+._xpurple {
+  border-bottom: 4px solid #6D4BE0;
+}
+
+._xblackblue {
+  border-bottom: 4px solid #03212D;
+}
+
+._xrosa {
+  border-bottom: 4px solid #E334A0;
+}
+
+._xblue {
+  border-bottom: 4px solid #00A9ED;
+}
+
+._xblacklight {
+  border-bottom: 4px solid #03212D;
+}
+
+._xgray {
+  border-bottom: 4px solid #464646;
+}
+
+._xblack {
+  border-bottom: 4px solid #000000;
+}
+
+._xorange {
+  border-bottom: 4px solid #FF8900;
+}
+
+.button-azul-radius-detalle {
+  background-color: #1faeef !important;
+  color: #fff !important;
+  border: 1px solid #1faeef !important;
+  border-radius: 25px !important;
+  border: 1px solid #53ACE9;
+  margin-top: 20px !important;
+  margin-bottom: 20px !important;
+  width: 187px !important;
+  height: 36px !important;
+  margin-left: 40px !important;
+  margin-right: 40px !important;
+
+  @media (min-width: 1023px) {
+    font-size: 10px !important;
+  }
+
+  @media (min-width: 1279px) {
+    font-size: 12px !important;
+  }
+
+  @media (min-width: 1439px) {
+    font-size: 12px !important;
+  }
+
+  @media (min-width: 1919px) {
+    font-size: 14px !important;
+  }
+}
+
+.button-azul-radius-detalle:disabled {
+  opacity: 0.65;
+}
+
+.button-azul-radius-detalle:disabled:hover {
+  background-color: #1faeef !important;
+  color: #fff !important;
+  border: 1px solid #1faeef !important;
+}
+
+.button-azul-radius-detalle:hover,
+.button-blanco-radius-detalle:hover {
+  background-color: #ff8900 !important;
+  color: #fff !important;
+  border-color: #ff8900 !important;
+}
+
+.calendar-icon-banner-two {
+  -webkit-filter: invert(100%) !important;
+  filter: invert(100%) !important;
+}
+
+.info-detalle-icon {
+  font-size: 72px !important;
+  color: #ff8900 !important;
+}
+
+.container-detalle-card-body {
+  height: 110px !important;
+}
+
+.container-detalle-card-body-bold {
+  font-family: 'Work-Sans-Bold' !important;
+}
+
+.container-background-participantes-banner-two {
+  height: 500px !important;
+  background-size: cover !important;
+  background-attachment: fixed !important;
+}
+
+.row-container-date-banner {
+  padding: 80px 0 0 100px;
+}
+
+.container-detalle-card-body-semibold-work {
+  font-family: 'Work-Sans-SemiBold' !important;
+}
+
+.container-detalle-semibold {
+  font-family: 'Montserrat-SemiBold' !important;
+}
+
+.container-detalle-card-body-semibold {
+  font-family: 'Montserrat-SemiBold' !important;
+  font-size: 16px !important;
+  margin-top: 30px !important;
+}
+
+.container-detalle-card-body-regular {
+  font-family: 'Work-Sans-Regular' !important;
+}
+
+.detail-font-22 {
+  font-size: 22px !important;
+}
+
+.detail-font-18 {
+  font-size: 18px !important;
+}
+
+.img-documentacion-tecnica-evaluacion {
+  width: 48px !important;
+  height: 64px !important;
+}
+
+.descripcion-documentacion-tecnica-evaluacion {
+  margin-top: 30px !important;
+  font-family: 'Work-Sans-Regular' !important;
+  font-size: 14px !important;
+  text-align: center !important;
+}
+
+.cabecera-detalle-tiempo-faltante {
+  text-align: center !important;
+  width: 208px !important;
+  height: 208px !important;
+  border-radius: 20px !important;
+  box-shadow: 0px 20px 40px #00000014 !important;
+}
+
+.box-documento-tecnico {
+  padding: 20px !important;
+}
+
+.detail-convocatoria-img {
+  object-fit: cover;
+  object-position: center;
+}
+
+.detail-convocatoria-objeto-img {
+  // width: 50% !important;
+  margin: 0 15px 15px 0;
+  justify-content: left;
+  display: flex;
+  float: left;
+  overflow: hidden;
+  clear: both;
+}
+
+@media (max-width: 1600px) {
+  .detail-convocatoria-img {
+    width: 600px !important;
+    height: 410px !important;
+  }
+
+}
+
+@media (max-width: 1585px) {
+  .detail-convocatoria-img {
+    width: 580px !important;
+  }
+
+  // .detail-convocatoria-objeto-img {
+  //   width: 50% !important;
+  // }
+}
+
+@media (max-width: 1450px) {
+  .detail-convocatoria-img {
+    width: 500px !important;
+    height: 410px !important;
+  }
+}
+
+@media (max-width: 1350px) {
+  .detail-convocatoria-img {
+    height: 410px !important;
+  }
+
+  .detail-convocatoria-objeto-img {
+    margin: 0 15px 15px 0 !important;
+  }
+
+
+}
+
+@media (max-width: 1202px) {
+  .card-detalle-convocatoria {
+    height: 180px !important;
+  }
+  
+  .detail-convocatoria-objeto-img {
+    margin: 0 15px 15px 0;
+  }
+}
+
+@media (max-width: 1159px) {
+  .card-detalle-convocatoria {
+    height: 220px !important;
+  }
+}
+
+@media (max-width: 1050px) {
+  .card-detalle-convocatoria {
+    height: 240px !important;
+
+  }
+}
+
+@media (max-width: 1024px) {
+  .element-responsive {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 1150px) {
+  .container-detail-convocatoria-objeto {
+    flex-direction: column !important;
+  }
+
+  .detail-convocatoria-objeto-img {
+    margin: auto !important;
+  }
+
+  .detail-convocatoria-objeto-details {
+    margin-top: 30px !important;
+    margin-left: 0 !important;
+  }
+
+  .detail-convocatoria-objeto-img,
+  .detail-convocatoria-img,
+  .detail-convocatoria-objeto-details {
+    width: 100% !important;
+  }
+}
+
+@media (max-width: 1050px) {
+
+  .container-detalle-card-body,
+  .container-detalle-info-convocatoria,
+  .container-detail-tecnicos-evaluacion-convocatoria {
+    flex-direction: column !important;
+  }
+
+  .container-detalle-info-convocatoria {
+    text-align: center !important;
+    margin-top: 170px !important;
+  }
+
+  .container-detalle-info-detail-card,
+  .container-detalle-perfil-card {
+    margin-top: 20px !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  .card-detalle-convocatoria {
+    height: auto !important;
+  }
+}
+
+@media (max-width: 992px) {
+  .row-card-column {
+    flex-direction: column !important;
+  }
+}
+
+@media (max-width: 991px) {
+
+  .container-detalle-card-body-bold,
+  .contenedor-icon-info {
+    text-align: center !important;
+  }
+
+  .card-item-perfil-entidad {
+    margin-bottom: 15px !important;
+  }
+
+  .row-card-column {
+    .row-card-disabled {
+      margin-right: 0 !important;
+    }
+
+    .row-card-text-column {
+      margin-bottom: 20px !important;
+    }
+
+    .col-12 {
+      width: 100% !important;
+    }
+  }
+
+}
+
+@media (max-width: 850px) {
+  .row-container-date-banner {
+    padding: 80px 0 0 60px !important;
+  }
+}
+
+@media (max-width: 781px) {
+
+  .container-date-responsive-card,
+  .cabecera-detalle-tiempo-faltante-responsive {
+    display: block !important;
+  }
+
+  .container-date-banner-two {
+    display: none !important;
+  }
+
+  .background-detalle-tiempo-faltante {
+    background-color: #FAFAFA;
+    height: 113px !important;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 75px;
+  }
+
+  .cabecera-detalle-tiempo-faltante {
+    background-color: white !important;
+  }
+
+  .font-responsive-regresar {
+    font-family: 'Work-Sans-Medium' !important;
+  }
+
+  .container-background-participantes-banner-two {
+    background-size: 150% !important;
+    background-repeat: no-repeat !important;
+    background-position: center top !important;
+  }
+
+  .card-detail-convocatoria {
+    margin-top: -340px !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .flex-direction-responsive-buttons {
+    margin: 0 auto !important;
+    align-items: center !important;
+  }
+
+  .title_date_detail {
+    text-align: left !important;
+  }
+}
+
+@media (max-width: 445px) {
+
+  .button-azul-radius-detalle,
+  .button-blanco-radius-detalle {
+    margin-left: 20px !important;
+    margin-right: 20px !important;
+  }
+}

@@ -1,0 +1,29 @@
+.container__info {
+    background-color: #ffff;
+    margin: 24px;
+    border-radius: 10px;
+    padding: 23px;
+    .header__info {
+        display: flex;
+        justify-content: space-between;
+        .title {
+            font-family: "Montserrat-SemiBold";
+
+            .title__obligatorio {
+                font-family: "Montserrat-Regular";
+            }
+        }
+
+        .codigo__convocatoria {
+            font-family: "Montserrat-Regular";
+        }
+    }
+
+    .no__space {
+        margin: 0;
+    }
+
+    .form__container {
+        margin-top: 24px;
+    }
+}

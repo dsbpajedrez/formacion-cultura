@@ -1,0 +1,41 @@
+.menu {
+  max-height: 400px;
+  overflow: auto;
+  overflow-x: hidden;
+  border: 2px solid #f0f0f0;
+  .container__categorias__item {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    width: 100%;
+
+    .ant-checkbox-wrapper + .ant-checkbox-wrapper {
+      margin: 0;
+    }
+  }
+}
+.check__categoria {
+  padding-left: 1%;
+}
+
+.ant-menu-light .ant-menu-submenu-active,
+.ant-menu-light {
+  color: #000 !important;
+}
+
+.ant-menu-submenu:hover {
+  .ant-menu-submenu-title {
+    .ant-menu-submenu-arrow {
+      color: #fff !important;
+    }
+  }
+}
+
+
+// .ant-menu-submenu-arrow:hover {
+//     color: #fff !important;
+// }
+
+// .ant-menu .ant-menu-root .ant-menu-inline .ant-menu-light .menu {
+
+// }

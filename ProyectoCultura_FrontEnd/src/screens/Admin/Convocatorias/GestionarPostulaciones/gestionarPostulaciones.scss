@@ -1,0 +1,22 @@
+.tabs-modal-postulaciones {
+  .ant-tabs-nav {
+    background: #1689be;
+    .ant-tabs-nav-wrap {
+      .ant-tabs-nav-list {
+        padding-left: 16px;
+        .ant-tabs-tab {
+          .ant-tabs-tab-btn {
+            color: white !important;
+            font-family: "Montserrat-Regular" !important;
+          }
+        }
+        .ant-tabs-tab-active {
+          .ant-tabs-tab-btn {
+            color: white !important;
+            font-family: "Montserrat-Bold" !important;
+          }
+        }
+      }
+    }
+  }
+}

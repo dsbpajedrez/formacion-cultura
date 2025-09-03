@@ -1,0 +1,169 @@
+.background-titulos-jurados-amarillo {
+  background-color: #ff8900 !important;
+}
+
+.background-titulos-jurados-verde {
+  background-color: #25c46e !important;
+}
+
+.background-titulos-jurados-morado {
+  background-color: #de096b !important;
+}
+.null-text{
+  color: gray;
+  font-weight: bold;
+}
+.numero-seleccionar-postulacion {
+  display: flex;
+  width: 1.8%;
+  height: 1.5%;
+  justify-content: center;
+  color: #ffffff;
+  align-items: center;
+  border-radius: 5rem;
+}
+.tab-pane-jurados.ui.segment{
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.tab-grid-jurados.ui.grid{
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.tabs-jurados{
+  width: 100% !important;
+  height: 100% !important;
+
+}
+.segment-shadow{
+  margin: 0 !important;
+  width: 100% !important;
+}
+.tabla-jurados{
+  background-color: '#f0f2f5';
+  margin: 0 !important;
+  border: none !important;
+  height: 66vh !important;
+}
+.titulo-numero-postulacion {
+  margin-left: 16px !important;
+  padding-bottom: 0.5%;
+  border-bottom: 1px solid #b0b0b0;
+}
+
+.container-form-registro-jurados {
+    width: 90%;
+    padding-left: 3%;
+}
+
+.container-form-jurados-input-left {
+  padding-right: 1%;
+}
+
+.container-form-jurados-input-right {
+  padding-left: 1%;
+}
+
+.container-form-jurados-input-center {
+  padding-left: 0.5%;
+  padding-right: 0.5%;
+}
+
+.container-span-titulos-bottom {
+  display: flex;
+  align-items: center;
+  // margin-bottom: 1%;
+}
+
+.padding-top-inicio-formularios {
+  padding-top: 2%;
+}
+.ver_convocatoria{
+  color: turquoise;
+  cursor: pointer;
+}  
+// Modal Ver Jurado
+.ui.segment {
+  box-shadow: none;
+  border: none;
+  padding:  1em !important;
+}
+.modal-jurado {
+  border-radius: 1rem !important;
+  box-shadow: none !important;
+  height: 85% !important;
+  max-height: 85% !important;
+}
+.ui.fullscreen.modal {
+  left: auto !important;
+}
+.ui.tabular.menu .active.item {
+  border-color: none;
+}
+.card-jurado {
+  margin: 0 -20px;
+}
+.card-jurado div {
+  box-shadow: none !important;
+  width: 85%;
+  padding: 3px;
+}
+.card-jurado-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto;
+}
+.ui .pointing .secondary .menu{
+  overflow: none;
+  height: 100%;
+  margin: 5px 0;
+}
+// texto status
+
+.titulos-jurados-verde {
+  color: #25c46e !important;
+  font-weight: bold;
+}
+
+.titulos-jurados-morado {
+  color: #de096b !important;
+  font-weight: bold;
+}
+
+.main--formal-box {
+  background-color: white !important;
+  text-align: start;
+  font-size: 15px;
+}
+
+.evalpro_containt_head_text p {
+  color: #9a9e9c;
+  font-weight: 100;
+}
+
+.evalpro_containt_head_text span {
+  color: black;
+  font-weight: 900;
+}
+
+.evalpro_containt_text p {
+  color: #9a9e9c;
+}
+
+.form--btm-btn-box button {
+  border-radius: 50px;
+  float: right;
+}
+
+.ant-input-search > .ant-input-group > .ant-input-group-addon:last-child .ant-input-search-button {
+  background-color: transparent;
+  color: #1890ff;
+  border: none;
+}
+
+.terminos{
+  cursor: pointer;
+}

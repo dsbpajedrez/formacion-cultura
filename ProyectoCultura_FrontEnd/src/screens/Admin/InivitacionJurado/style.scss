@@ -1,0 +1,46 @@
+.ant-modal-mask {
+    background-color: #4B643B;
+    opacity: 0.79;
+}
+
+.modal__container {
+    text-align: center;
+    padding: 0px 20px;
+    background-color: #FFFFFF;
+    .title__modal {
+        color: #2F7E05;
+        font-size: 22px;
+        font-family: "Montserrat-SemiBold";
+    }
+    .modal__parrafo {
+        color: #1B1C1D;
+        font-size: 14px;
+        font-family: "Work-Sans-Regular";
+    }
+    .modal__parrafo__bold {
+        font-weight: bold;
+    }
+}
+
+// .ant-modal-footer {
+//     display: flex;
+//     // justify-content: center;
+//     // padding: 28px 0px;
+
+//     .btn__aceptar__modal {
+//         font-size: 12px;
+//         font-family: "Montserrat-SemiBold";
+//         background-color: #1faeef;
+//         border-radius: 50px;
+//         color: #FFFFFF;
+//         width: 83px;
+//         opacity: 1;
+//         height: 36px;
+//         border: none;
+//         text-align: center;
+//         &:hover {
+//             background-color: #F28C02;
+//             cursor: pointer;
+//         }
+//     }
+// }

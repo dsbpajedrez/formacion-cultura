@@ -1,0 +1,255 @@
+.ui.secondary.pointing.menu {
+  // border: none !important;
+  border-bottom: 1px solid #aaaaaa;
+  background-color: #ffffff;
+}
+
+.ui.secondary.pointing.menu .active.item {
+  font-family: "Montserrat-Bold" !important;
+  color: #000000 !important;
+  padding-left: 1%;
+  padding-right: 1%;
+  margin-left: 2.4%;
+  border-bottom: 3px solid #1faeef;
+}
+
+.ui.secondary.pointing.menu .item {
+  font-family: "Montserrat-Regular";
+  color: #abafb3 !important;
+  font-size: 13px;
+}
+
+.ui.secondary.pointing.menu .active.item:hover {
+  border-color: #1faeef;
+}
+
+.ant-btn:empty {
+  display: none !important;
+}
+
+.ant-breadcrumb > span,
+.ant-breadcrumb-link {
+  margin-left: 0 !important;
+  color: #1BA0FF !important;
+}
+
+.ant-select-selector {
+  border-radius: 6px !important;
+}
+
+.ant-select-arrow {
+  color: #1faeef;
+  font-size: 14px;
+}
+
+.ant-input-lg,
+.ant-input-affix-wrapper-lg,
+.ant-input {
+  border-radius: 6px !important;
+  padding-top: 7px !important;
+  padding-bottom: 7px !important;
+}
+
+.ant-select-selector {
+  padding-top: 3px !important;
+}
+
+.ant-input-lg input,
+.ant-input-affix-wrapper-lg input,
+.ant-input input {
+  padding-top: 7px;
+  padding-bottom: 7px;
+}
+
+.ant-form-item-label > label.ant-form-item-required:not(.ant-form-item-required-mark-optional)::before {
+  display: none !important;
+}
+
+.ant-form-item-required {
+  color: #707070 !important;
+  font-family: "Montserrat-Bold";
+}
+
+// .ant-form-vertical .ant-form-item-label {
+//   padding: 0 !important;
+// }
+
+.ant-image {
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+}
+
+.ant-image-img {
+  display: flex !important;
+}
+
+.ant-form-item-required {
+  @media (min-width: 1279px) {
+    font-size: 10px !important;
+  }
+  @media (min-width: 1439px) {
+    font-size: 12px !important;
+  }
+  @media (min-width: 1919px) {
+    font-size: 14px !important;
+  }
+}
+
+.ant-btn-round {
+  height: 38px;
+  @media (min-width: 1919px) {
+    height: 50px !important;
+    padding-left: 14% !important;
+    padding-right: 14% !important;
+  }
+}
+
+.ant-input-affix-wrapper {
+  padding-right: 0 !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  padding-left: 10px;
+  border-radius: 6px !important;
+}
+
+.ant-input-affix-wrapper .ant-input-suffix {
+  margin-right: 10px;
+}
+
+.breadcrumb-administrador {
+  z-index: 0;
+}
+
+.breadcrumb-administrador span .ant-breadcrumb-separator {
+  color: #ffffff;
+}
+
+.ant-breadcrumb-separator {
+  color: black !important;
+}
+
+// .ant-select-single:not(.ant-select-customize-input) .ant-select-selector {
+//   height: 38px !important;
+// }
+
+// .ant-select-multiple .ant-select-selector {
+//   padding: 4px 4px !important;
+// }
+
+.ant-input-number {
+  width: 100% !important;
+  height: 38px;
+}
+
+.ant-tabs-nav {
+  margin-bottom: 0 !important;
+}
+
+.ant-tabs-tab {
+  color: #b0b0b0;
+}
+
+.ant-tabs-content-holder {
+  height: 100%;
+  .ant-tabs-content {
+    height: 100%;
+  }
+}
+
+.ant-tabs-tab {
+  padding: 0%;
+}
+.ant-tabs-tab-active {
+  @media (min-width: 1919px) {
+    border-bottom: 5px solid #1faeef !important;
+    border-radius: 2px;
+    z-index: 1;
+    padding-left: 1% !important;
+    padding-right: 1% !important;
+  }
+}
+
+// .ant-tabs-nav-list {
+//   width: 100%;
+//   padding-left: 4%;
+//   border-bottom: 1px solid #aaaaaa;
+// }
+
+// .tabvs-convocatorias {
+//   .ant-tabs-nav-list {
+//     width: 100%;
+//     padding-left: 4%;
+//     border-bottom: 1px solid #aaaaaa;
+//   }
+// }
+.ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {
+  // color: black !important;
+  //font-family: "Montserrat-SemiBold" !important;
+}
+
+.tabvs-convocatorias {
+  .ant-tabs-nav {
+    .ant-tabs-nav-wrap {
+      .ant-tabs-nav-list {
+        .ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {
+          color: black !important;
+          width: 100%;
+          // border-bottom: 1px solid #aaaaaa;
+        }
+      }
+    }
+  }
+}
+.tabvs-convocatorias {
+  .ant-tabs-nav {
+    padding-left: 20px !important;
+  }
+}
+
+.tabvs-convocatorias {
+  .ant-tabs-nav {
+    .ant-tabs-nav-wrap {
+      .ant-tabs-nav-list {
+        .ant-tabs-tab-active {
+          padding-left: 20px !important;
+          padding-right: 20px !important;
+        }
+      }
+    }
+  }
+}
+
+.nombreArchivo {
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+}
+
+.archivos-documentos-administrativos {
+  padding: 0 !important;
+}
+
+.landing-tabs {
+  .tablist {
+    .ant-tabs-nav-wrap {
+      .ant-tabs-nav-list {
+        .ant-tabs-tab-active {
+          color: #3567cc !important;
+          .ant-tabs-tab-btn {
+            font-size: 24px !important;
+          }
+        }
+      }
+    }
+  }
+}
+
+.menu-item-layout-view.ant-menu-submenu-selected {
+  background-color: #632264;
+  color: white !important;
+}
+
+// .ant-modal-wrap {
+//   background-color: #6da3fc;
+// }

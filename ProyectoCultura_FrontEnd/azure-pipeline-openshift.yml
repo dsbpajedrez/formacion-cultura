@@ -1,0 +1,28 @@
+variables:
+    - ${{ if eq( variables['Build.SourceBranchName'],'QA' ) }}:
+          - group: CD-Automation-QA
+    - ${{ if eq( variables['Build.SourceBranchName'],'PDD_OPENSHIFT' ) }}:
+          - group: CD-Automation-PDD
+trigger:
+  branches:
+    include:
+    - QA
+    - PDD_OPENSHIFT
+name: $(date:yyyyMMdd)$(rev:.r)
+resources:
+  repositories:
+  - repository: OpenshiftQA # In a different organization
+    type: git
+    name: Openshift
+    ref: QA
+  - repository: OpenshiftPDD # In a different organization
+    type: git
+    name: Openshift
+    ref: master
+  - repository: deploy
+    type: git
+    name: DevOps/DespliegueAutomatico
+    ref: "develop"
+
+stages:
+  - template: azure-pipelines-openshift.yml@deploy

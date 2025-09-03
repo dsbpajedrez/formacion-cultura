@@ -1,0 +1,113 @@
+// home
+.content-cards {
+  position: relative;
+  top: -5.66rem;
+  bottom: 0;
+  background-image: url(../../src/assets/danza.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  padding-bottom: 40px;
+}
+
+#cards {
+  position:relative;
+  top:-72px;
+}
+
+#texto-superior {
+  background: white;
+  color: #000;
+  padding-bottom: 6rem;
+  box-shadow: 0 5px 3px #00000015 inset;
+  padding-bottom: 140px;
+}
+#texto-superior h4 {
+  font-size: 18px;
+  font-family: 'Montserrat-Bold';
+}
+
+#texto-superior p {
+  font-size: 12px;
+  font-family: 'Montserrat-Regular';
+}
+
+#cards .card {
+  min-width: 267px;
+  max-width: 267px;
+  min-height: 202px;
+  max-height: 202px;
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.16);
+  border-radius: 15px;
+  border: 0;
+}
+#cards .card .card-header {
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  background-color: #ffffff;
+}
+
+#cards .card .card-header span {
+  color: #632264;
+  font-size: 18px;
+}
+#cards .card .card-header span > h5 {
+  font-weight: 700;
+}
+#cards .card .card-body p {
+  font-size: 14px;
+}
+#cards .card .button-card {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  border-radius: 15px;
+}
+
+#cards .card .button-card:hover {
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+.cultura-content {
+  box-shadow: 0 3px 10px #00000029;
+  background: #fff 0 0 no-repeat padding-box;
+  border-radius: 11px;
+  &.dash-card {
+    .ant-card-body {
+      padding: 16px 24px 0 24px;
+    }
+  }
+}
+
+.custom-list-style {
+    list-style: none;
+    li::before {
+        content: attr(data-icon);
+        color: #AE3E97;
+        font-size: 12px;
+        font-weight: bold;
+        margin-right: 16px;
+    }
+}
+
+.custom-list-style {
+      
+
+      a:hover {
+        color: #AE3E97 !important;
+      font-weight: bold;
+    }
+}
+
+
+
+
+
+.ant-card {
+    border-radius: 14px !important;
+}
+
+.ant-dropdown ul li:hover {
+  background-color: #0dcaf0 !important;
+  color:#fff!important;
+}
